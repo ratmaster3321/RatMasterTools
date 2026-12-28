@@ -2,13 +2,11 @@
   "schemaVersion": 1,
   "id": "ratmastertools",
   "version": "${version}",
-  "name": "RatMasterTools",
-  "description": "Client-side Donut SMP payment tracker and auction helper.",
+  "name": "RatMaster Tools",
+  "description": "Donation chat detection, tier matching, and cinematic visual controls.",
   "authors": ["ratmaster3321"],
   "environment": "client",
-  "entrypoints": {
-    "client": ["net.ratmaster.tools.RatMasterToolsClient"]
-  },
+  "entrypoints": { "client": ["com.ratmaster.tools.RatMasterTools"] },
   "depends": {
     "fabricloader": ">=0.18.0",
     "minecraft": "1.21.11",
