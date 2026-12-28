@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "ratmastertools",
+  "version": "${version}",
+  "name": "RatMaster Tools",
+  "description": "Donation chat detection, tier matching, and cinematic visual controls.",
+  "authors": ["ratmaster3321"],
+  "environment": "client",
+  "entrypoints": { "client": ["com.ratmaster.tools.RatMasterTools"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
